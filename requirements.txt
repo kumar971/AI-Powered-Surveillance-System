@@ -1,0 +1,22 @@
+# AI-Powered Security & Surveillance System — Dependencies
+# Install: pip install -r requirements.txt
+
+# Core
+ultralytics>=8.1.0          # YOLOv8 detection + pose
+opencv-python>=4.8.0
+numpy>=1.24.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Tracking
+deep-sort-realtime>=1.3.2   # DeepSORT tracker
+
+# UI
+streamlit>=1.28.0
+
+# Alert system
+pytz>=2023.3
+
+# Training (optional, only needed for model training)
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
